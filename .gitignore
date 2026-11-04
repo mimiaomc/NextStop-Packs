@@ -1,0 +1,12 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor backup & temporary files
+*~
+*.swp
+*.tmp
+*.bak
+
+# Locally created release zips
+*.zip
